@@ -25,12 +25,14 @@
             "id": "8390f6424909eb8b",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "2. БД и работа с данными/2.2. Redis и Kafka/2.2.5. ~ Kafka ~ ИНФОГРАФИКА.md"
+                "file": "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "2.2.5. ~ Kafka ~ ИНФОГРАФИКА"
+              "icon": "lucide-file",
+              "title": "9.2. ВОПРОСЫ"
             }
           }
         ],
@@ -157,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2. БД и работа с данными/2.2. Redis и Kafka/2.2.5. ~ Kafka ~ ИНФОГРАФИКА.md",
+                "file": "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -214,6 +216,8 @@
   },
   "active": "8390f6424909eb8b",
   "lastOpenFiles": [
+    "6. ~ ПРАКТИКИ ~/6.0. Модуль 2/6.0.3. (П) Массивы и слайсы.md",
+    "2. БД и работа с данными/2.2. Redis и Kafka/2.2.5. ~ Kafka ~ ИНФОГРАФИКА.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.3. ЛАЙВКАКИ.md",
     "7. Углублённый Go ✦/7.2. Справочник терминов/7.2.15. gRPC.md",
@@ -249,13 +253,11 @@
     "МОИ/CQRS.md",
     "МОИ/CORS.md",
     "МОИ/CI_CD.canvas",
-    "МОИ/CAP.md",
     "МОИ/Асинхронные паттерны.canvas",
     "МОИ/Легенда Ланит",
     "МОИ/Легенда ВентраГо",
     "МОИ/Легенда Авито.zip",
     "МОИ/Легенда Авито",
-    "МОИ/Observability.md",
     "МОИ/GO",
     "МОИ",
     "99 ~ FILES ~/Pasted image 20261107170433.png",
