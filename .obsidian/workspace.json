@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "7. Углублённый Go ✦/7.3. System Design/7.3.1. T. OUTBOX.md",
+                "file": "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "7.3.1. T. OUTBOX"
+              "title": "9.2. ВОПРОСЫ"
             }
           }
         ],
@@ -159,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "7. Углублённый Go ✦/7.3. System Design/7.3.1. T. OUTBOX.md",
+                "file": "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -216,13 +216,13 @@
   },
   "active": "8390f6424909eb8b",
   "lastOpenFiles": [
-    "7. Углублённый Go ✦/7.3. System Design/7.3.2. T. INBOX.md",
-    "7. Углублённый Go ✦/7.3. System Design/7.3.1. T. OUTBOX.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.4. Slotegrator подготовка.md",
+    "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.1. ЛЕГЕНДА.md",
+    "7. Углублённый Go ✦/7.3. System Design/7.3.1. T. OUTBOX.md",
+    "7. Углублённый Go ✦/7.3. System Design/7.3.2. T. INBOX.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.0. РЕЗЮМЕ.md",
     "9. РЕЗЮМЕ, ЛЕГЕНДА/9.3. ЛАЙВКАКИ.md",
-    "9. РЕЗЮМЕ, ЛЕГЕНДА/9.2. ВОПРОСЫ.md",
     "6. ~ ПРАКТИКИ ~/6.0. Модуль 2/6.0.3. (П) Массивы и слайсы.md",
     "2. БД и работа с данными/2.2. Redis и Kafka/2.2.5. ~ Kafka ~ ИНФОГРАФИКА.md",
     "7. Углублённый Go ✦/7.2. Справочник терминов/7.2.15. gRPC.md",
